@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Wishes - Celebrate Special Moments</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="stars"></div>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">🎂 Birthday Wishes</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#send-wish">Send Wish</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1>Celebrate Life's Special Moments</h1>
+                <p>Send heartfelt birthday wishes to your loved ones</p>
+                <button class="cta-button" onclick="scrollToSection('send-wish')">Send a Wish Now</button>
+            </div>
+            <div class="balloons">
+                <span class="balloon" style="--delay: 0s; --color: #FF6B6B;"></span>
+                <span class="balloon" style="--delay: 0.5s; --color: #4ECDC4;"></span>
+                <span class="balloon" style="--delay: 1s; --color: #FFE66D;"></span>
+                <span class="balloon" style="--delay: 1.5s; --color: #95E1D3;"></span>
+            </div>
+        </section>
+
+        <!-- Send Wish Section -->
+        <section id="send-wish" class="send-wish">
+            <h2>Send a Birthday Wish</h2>
+            <form class="wish-form" id="wishForm">
+                <div class="form-group">
+                    <label for="recipientName">Recipient's Name</label>
+                    <input type="text" id="recipientName" name="recipientName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="birthDate">Birthday Date</label>
+                    <input type="date" id="birthDate" name="birthDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="yourName">Your Name</label>
+                    <input type="text" id="yourName" name="yourName" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="wishMessage">Your Birthday Wish</label>
+                    <textarea id="wishMessage" name="wishMessage" rows="6" placeholder="Write your heartfelt message here..." required></textarea>
+                    <div class="char-count"><span id="charCount">0</span>/500</div>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
+                        <option value="funny">Funny</option>
+                        <option value="heartfelt">Heartfelt</option>
+                        <option value="inspirational">Inspirational</option>
+                        <option value="sweet">Sweet</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Wish 🎉</button>
+            </form>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <h2>Birthday Wishes Gallery</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterWishes('all')">All</button>
+                <button class="filter-btn" onclick="filterWishes('funny')">Funny</button>
+                <button class="filter-btn" onclick="filterWishes('heartfelt')">Heartfelt</button>
+                <button class="filter-btn" onclick="filterWishes('inspirational')">Inspirational</button>
+                <button class="filter-btn" onclick="filterWishes('sweet')">Sweet</button>
+            </div>
+            <div class="wishes-container" id="wishesContainer"></div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2>Get In Touch</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <h3>📧 Email</h3>
+                    <p>hello@birthdaywishes.com</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📱 Phone</h3>
+                    <p>+1 (555) 123-4567</p>
+                </div>
+                <div class="contact-item">
+                    <h3>🌐 Social Media</h3>
+                    <p>Follow us on Facebook, Instagram & Twitter</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Birthday Wishes. All rights reserved. | Made with ❤️ and 🎂</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+              </html>
